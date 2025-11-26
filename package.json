@@ -1,0 +1,29 @@
+{
+  "name": "gpa-calculator",
+  "version": "1.0.0",
+  "description": "A GPA calculator application built with React that allows users to input courses and calculate their GPA.",
+  "main": "src/main.jsx",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.79",
+    "@types/react-dom": "^18.2.25",
+    "@vitejs/plugin-react": "^4.2.1",
+    "vite": "^5.2.8"
+  },
+  "keywords": [
+    "GPA",
+    "calculator",
+    "React",
+    "Vite"
+  ],
+  "author": "Carter Gladden",
+  "license": "MIT"
+}

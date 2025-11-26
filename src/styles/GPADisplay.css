@@ -1,0 +1,10 @@
+.gpa-display {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.gpa-display h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 0;
+}
